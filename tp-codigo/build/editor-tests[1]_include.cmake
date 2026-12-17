@@ -1,0 +1,5 @@
+if(EXISTS "/workspaces/tp-codigo/build/editor-tests[1]_tests.cmake")
+  include("/workspaces/tp-codigo/build/editor-tests[1]_tests.cmake")
+else()
+  add_test(editor-tests_NOT_BUILT editor-tests_NOT_BUILT)
+endif()

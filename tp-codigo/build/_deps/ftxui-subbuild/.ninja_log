@@ -1,0 +1,19 @@
+# ninja log v5
+26584	26631	1795920740363186800	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install	ce81e764c6bcf7bd
+117	26315	1795920740040088200	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-download	ccf8084a1906b312
+26517	26574	1795920740306178900	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build	fe263de899c25515
+26517	26574	1795920740306178900	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build	fe263de899c25515
+26713	26822	1795920740550591900	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate-complete	c99a4c7954584026
+26713	26822	1795920740550591900	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-done	c99a4c7954584026
+26642	26700	1795920740427887900	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test	58206a1b86798d6a
+25	112	1795920713847034600	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-mkdir	d02042ba2e46f212
+25	112	1795920713847034600	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-mkdir	d02042ba2e46f212
+117	26315	1795920740040088200	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-download	ccf8084a1906b312
+26584	26631	1795920740363186800	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install	ce81e764c6bcf7bd
+26642	26700	1795920740427887900	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test	58206a1b86798d6a
+26447	26504	1795920740234814800	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure	a255b6bfc9be03bf
+26713	26822	1795920740550591900	CMakeFiles/ftxui-populate-complete	c99a4c7954584026
+26350	26437	1795920740168300600	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch	b6704f9e642f5134
+26713	26822	1795920740550591900	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-done	c99a4c7954584026
+26350	26437	1795920740168300600	/workspaces/tp-codigo/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch	b6704f9e642f5134
+26447	26504	1795920740234814800	ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure	a255b6bfc9be03bf
